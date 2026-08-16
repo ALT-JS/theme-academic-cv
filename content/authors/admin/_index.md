@@ -17,27 +17,28 @@ status:
 superuser: true
 
 # Role/position/tagline
-role: Undergrad Student major in CS
+role: Graduate Student major in CS
 
 # Organizations/Affiliations to show in About widget
 organizations:
-  - name: ShanghaiTech University
-    url: https://www.shanghaitech.edu.cn/
+  - name: Carnegie Mellon University
+    url: https://www.cmu.edu
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include Artificial Intelligence, Deep Learning, Computer Vision and LLMs.
+bio: I'm a graduate student at CMU School of Computer Science, studying software engineering.
 
 # Interests to show in About widget
 interests:
-  - Artificial Intelligence
-  - Deep Learning
   - Computer Vision
   - Large Language Models
-  - Embodied AI
+  - Scalable Systems
 
 # Education to show in About widget
 education:
   courses:
+    - course: Master of Software Engineering - Scalable Systems
+      institution: Carnegie Mellon University
+      year: 2027
     - course: UCB GLOBE COE Exchange program in Computer Science
       institution: University of California, Berkeley
       year: 2024
@@ -98,7 +99,7 @@ social:
     link: '/#contact'
   - icon: twitter
     icon_pack: fab
-    link: https://twitter.com/altjasonspeed
+    link: https://twitter.com/jiashend
     label: Follow me on Twitter
     display:
       header: true
@@ -108,9 +109,9 @@ social:
   - icon: github
     icon_pack: fab
     link: https://github.com/ALT-JS
-  # - icon: linkedin
-  #   icon_pack: fab
-  #   link: https://www.linkedin.com/
+  - icon: linkedin
+    icon_pack: fab
+    link: https://www.linkedin.com/in/jiashen-du
   # Link to a PDF of your resume/CV.
   # To use: copy your resume to `static/uploads/resume.pdf`, enable `ai` icons in `params.yaml`,
   # and uncomment the lines below.
@@ -122,5 +123,5 @@ social:
 highlight_name: true
 ---
 
-I’m a University student of SIST in ShanghaiTech University. My research interests include Artificial Intelligence, Deep Learning, Computer Vision, 3D human Reconstruction / Generation, LLMs and Embodied AI.
+I’m a master student in software engineering, specifically in scalable systems, at Carnegie Mellon University. I have previous research experience in Human Object-Ineraction and Human Motion Generation.
 {style="text-align: justify;"}

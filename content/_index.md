@@ -242,15 +242,15 @@ sections:
       text: |-
 
       # Contact (add or remove contact options as necessary)
-      email: jason_du@berkeley.edu
+      email: jiashend@andrew.cmu.edu
       # email: dujsh2022@shanghaitech.edu.cn
       address:
-        street: 1 ZhongKe Road
-        city: Shanghai
-        region: Pudong New District
-        postcode: '200100'
-        country: China
-        country_code: CN
+        street: 5000 Forbes Avenue
+        city: Pittsburgh
+        region: PA
+        postcode: '15213'
+        country: US
+        country_code: US
       # Choose a map provider in `params.yaml` to show a map from these coordinates
       # coordinates:
       #   latitude: '37.4275'
@@ -259,11 +259,11 @@ sections:
         - icon: twitter
           icon_pack: fab
           name: DM Me
-          link: 'https://twitter.com/altjasonspeed'
-        - icon: envelope
-          icon_pack: fas
-          name: dujsh2022@shanghaitech.edu.cn
-          link: 'mailto:dujsh2022@shanghaitech.edu.cn'
+          link: 'https://twitter.com/jiashend'
+        # - icon: envelope
+        #   icon_pack: fas
+        #   name: dujsh2022@shanghaitech.edu.cn
+        #   link: 'mailto:dujsh2022@shanghaitech.edu.cn'
         # - icon: video
         #   icon_pack: fas
         #   name: Zoom Me
