@@ -17,7 +17,7 @@ status:
 superuser: true
 
 # Role/position/tagline
-role: Graduate Student major in CS
+role: M.S. Software Engineering Student
 
 # Organizations/Affiliations to show in About widget
 organizations:
@@ -25,12 +25,12 @@ organizations:
     url: https://www.cmu.edu
 
 # Short bio (displayed in user profile at end of posts)
-bio: I'm a graduate student at CMU School of Computer Science, studying software engineering.
+bio: Master's student in Software Engineering (Scalable Systems) at Carnegie Mellon University, working on applied AI and LLM agent systems.
 
 # Interests to show in About widget
 interests:
-  - Computer Vision
-  - Large Language Models
+  - LLM Agents & Applied AI
+  - Computer Vision & 3D Human Motion
   - Scalable Systems
 
 # Education to show in About widget
@@ -39,15 +39,12 @@ education:
     - course: Master of Software Engineering - Scalable Systems
       institution: Carnegie Mellon University
       year: 2027
-    - course: UCB GLOBE COE Exchange program in Computer Science
-      institution: University of California, Berkeley
-      year: 2024
-    - course: Undergrad in Computer Science
+    - course: B.S. in Computer Science
       institution: ShanghaiTech University
-      year: 2022
-    - course: High school undergrad
-      institution: No.2 High school of East China Normal University
-      year: 2019
+      year: 2026
+    - course: Berkeley Engineering GLOBE Exchange Program
+      institution: University of California, Berkeley
+      year: 2025
 
 # Skills
 # For available icons, see: https://docs.hugoblox.com/getting-started/page-builder/#icons
@@ -97,12 +94,6 @@ social:
   - icon: envelope
     icon_pack: fas
     link: '/#contact'
-  - icon: twitter
-    icon_pack: fab
-    link: https://twitter.com/jiashend
-    label: Follow me on Twitter
-    display:
-      header: true
   # - icon: graduation-cap # Alternatively, use `google-scholar` icon from `ai` icon pack
   #   icon_pack: fas
   #   link: https://scholar.google.co.uk/citations?user=sIwtMXoAAAAJ
@@ -123,5 +114,5 @@ social:
 highlight_name: true
 ---
 
-I’m a master student in software engineering, specifically in scalable systems, at Carnegie Mellon University. I have previous research experience in Human Object-Ineraction and Human Motion Generation.
+I’m a master’s student in Software Engineering (Scalable Systems) at Carnegie Mellon University. Before CMU, I spent a year at Baidu AI Cloud as a solution architect intern, designing LLM agents for commercial hardware products such as smart glasses and AI companions. I also have research experience in 3D human-object interaction and human motion generation, including a CVPR 2024 paper.
 {style="text-align: justify;"}

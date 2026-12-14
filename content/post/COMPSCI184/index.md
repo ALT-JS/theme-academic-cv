@@ -5,6 +5,7 @@ tags: ["cg", "berkeley"]
 date: 2025-02-01
 authors: ["Jiashen Du"]
 type: "post"
+featured: true
 image:
     placement: 1
 ---

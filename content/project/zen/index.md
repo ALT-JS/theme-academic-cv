@@ -4,6 +4,7 @@ summary: This is a Meta Quest track project for the Stanford XR Hackathon. We fo
 # tags:
 #   - Deep Learning
 date: '2024-11-10T00:00:00Z'
+draft: true
 
 # Optional external URL for project (replaces project detail page).
 external_link: 'https://devpost.com/software/zen-jc9ar4'

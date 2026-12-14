@@ -5,6 +5,7 @@ tags: ["cv", "berkeley"]
 date: 2025-02-01
 authors: ["Jiashen Du"]
 type: "post"
+featured: true
 ---
 ## CS C280 Spring 2025
 

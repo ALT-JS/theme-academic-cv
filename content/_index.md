@@ -128,25 +128,36 @@ sections:
   #   design:
   #     columns: '2'
 
-  - block: collection
+  - block: experience
+    id: experience
     content:
-      title: Recent Publications
-      text: |-
-        {{% callout note %}}
-        Quickly discover relevant content by [filtering publications](./publication/).
-        {{% /callout %}}
-      filters:
-        folders:
-          - publication
-        exclude_featured: false
+      title: Experience
+      date_format: Jan 2006
+      items:
+        - title: Solution Architect Intern (Applied AI / Forward-Deployed)
+          company: Baidu, Inc. — AI Cloud Group (ACG)
+          company_url: 'https://cloud.baidu.com'
+          location: Shanghai, China
+          date_start: '2025-06-01'
+          date_end: '2026-06-30'
+          description: |2-
+              Owned prompt architecture and function-calling design for LLM agents shipped in commercial hardware products.
+
+              * **AI learning camera:** replaced a delimiter-token output convention with a structured JSON response schema, eliminating LLM-to-backend parsing failures across an ecosystem nearing 1M users.
+              * **NOLO smart glasses:** cut voice-assistant latency to 0.7s first token and under 1.5s on function-calling tasks by pruning system prompts and adding progressive lead-ins, validated end to end over speech → LLM → TTS in RTC tests.
+              * **AI desktop-pet companion:** built a stateful Qwen 3.5 30B agent mapping emotional state to on-device expressions via function calls, with a safety-classification agent returning in-schema responses (~96% accuracy).
+              * **Baidu DuClaw:** prototyped an autonomous market-intelligence agent that turns scheduled web research into standardized industry reports; adopted by 10+ ACG workgroups and productized into DuClaw's app marketplace.
+              * Served as the customer-facing engineer: gathering requirements, running demos, and training client teams on Baidu AI Cloud.
     design:
       columns: '2'
-      view: citation
 
   - block: collection
     id: featured
     content:
-      title: Featured Publications
+      title: Publications
+      # Order by each publication's `weight` (1 = top)
+      sort_by: Weight
+      sort_ascending: true
       filters:
         folders:
           - publication
@@ -194,11 +205,11 @@ sections:
   - block: collection
     id: posts
     content:
-      title: Posts
+      title: Course Projects
       subtitle: ''
       text: ''
       # Choose how many pages you would like to display (0 = all pages)
-      count: 2
+      count: 0
       # Filter on criteria
       filters:
         folders:
@@ -206,6 +217,7 @@ sections:
         author: ""
         category: ""
         tag: ""
+        featured_only: true
         exclude_featured: false
         exclude_future: false
         exclude_past: false
@@ -213,7 +225,7 @@ sections:
       # Choose how many pages you would like to offset by
       offset: 0
       # Page order: descending (desc) or ascending (asc) date.
-      order: asc
+      order: desc
     design:
       # Choose a layout view
       view: compact
@@ -256,10 +268,6 @@ sections:
       #   latitude: '37.4275'
       #   longitude: '-122.1697'  
       contact_links:
-        - icon: twitter
-          icon_pack: fab
-          name: DM Me
-          link: 'https://twitter.com/jiashend'
         # - icon: envelope
         #   icon_pack: fas
         #   name: dujsh2022@shanghaitech.edu.cn
@@ -272,7 +280,7 @@ sections:
       autolink: true
       # Email form provider
       form:
-        provider: netlify
+        provider: ''
         formspree:
           id:
         netlify:

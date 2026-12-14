@@ -49,6 +49,7 @@ tags: []
 
 # Display this page in the Featured widget?
 featured: true
+weight: 1
 
 # Custom links (uncomment lines below)
 # links:

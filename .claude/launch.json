@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "hugo",
+      "runtimeExecutable": "/Users/jasondu/.local/hugo-0.124.1/hugo",
+      "runtimeArgs": ["server", "--port", "1313", "--disableFastRender", "--renderToMemory"],
+      "port": 1313
+    }
+  ]
+}
